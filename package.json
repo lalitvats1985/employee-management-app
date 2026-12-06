@@ -1,0 +1,9 @@
+{
+  "name": "employee-management-app",
+  "version": "1.0.0",
+  "description": "Production based Git PR learning lab",
+  "main": "app.js",
+  "scripts": {
+    "test": "node --test"
+  }
+}
